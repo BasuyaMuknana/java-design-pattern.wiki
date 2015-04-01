@@ -1,7 +1,7 @@
 # 工廠模式 Factory Pattern
 
 ## 示意圖
-[[factory-pattern-img](wiki_images/factory_pattern_uml_diagram.jpg)]
+[[wiki_images/factory_pattern_uml_diagram.jpg]]
 
 ## 謫要
 1. 要被製造的物件必須實作相同的interface(此例為Shape)。
