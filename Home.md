@@ -4,5 +4,5 @@
 ---
 1. [工廠模式 Factory Pattern](工廠模式 Factory Pattern)
 2. [抽象工廠模式 Abstract Factory Pattern](抽象工廠模式 Abstract Factory Pattern)
-
+3. [單例模式 Single Pattern](單例模式 Single Pattern)
 
