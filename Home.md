@@ -2,6 +2,7 @@
 原始程式碼與觀念內容來自於[tutorialspoint.com](http://www.tutorialspoint.com/design_pattern)。
 
 ---
-1. [工廠模式](factory-pattern)
+1. [工廠模式 Factory Pattern](factory-pattern)
+2. [抽象工廠模式 Abstract Factory Pattern](abstract-factory-pattern)
 
 
