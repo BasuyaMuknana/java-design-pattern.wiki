@@ -10,3 +10,4 @@
 6. [狀態模式 State Pattern](狀態模式 State Pattern)
 7. [橋接模式 Bridge Pattern](橋接模式 Bridge Pattern)
 8. [轉接器模式 Adaptor Pattern](轉接器模式 Adaptor Pattern)
+9. [篩選器模式 Filter Pattern](篩選器模式 Filter Pattern)
