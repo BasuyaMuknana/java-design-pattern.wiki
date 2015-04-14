@@ -8,3 +8,5 @@
 4. [原型模式 Prototype Pattern](原型模式 Prototype Pattern)
 5. [建構者模式 Builder Pattern](建構者模式 Builder Pattern)
 6. [狀態模式 State Pattern](狀態模式 State Pattern)
+7. [橋接模式 Bridge Pattern](橋接模式 Bridge Pattern)
+8. [轉接器模式 Adaptor Pattern](轉接器模式 Adaptor Pattern)
