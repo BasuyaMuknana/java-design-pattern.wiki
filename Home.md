@@ -5,4 +5,6 @@
 1. [工廠模式 Factory Pattern](工廠模式 Factory Pattern)
 2. [抽象工廠模式 Abstract Factory Pattern](抽象工廠模式 Abstract Factory Pattern)
 3. [單例模式 Singleton Pattern](單例模式 Singleton Pattern)
-
+4. [原型模式 Prototype Pattern](原型模式 Prototype Pattern)
+5. [建構者模式 Builder Pattern](建構者模式 Builder Pattern)
+6. [狀態模式 State Pattern](狀態模式 State Pattern)
