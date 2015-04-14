@@ -11,3 +11,4 @@
 7. [橋接模式 Bridge Pattern](橋接模式 Bridge Pattern)
 8. [轉接器模式 Adaptor Pattern](轉接器模式 Adaptor Pattern)
 9. [篩選器模式 Filter(Criteria) Pattern](篩選器模式 Filter(Criteria) Pattern)
+10. [合成模式 Composite Pattern](合成模式 Composite Pattern)
