@@ -26,6 +26,8 @@
 22. [策略模式 Strategy Pattern](策略模式 Strategy Pattern)
 23. [樣板模式 Template Pattern](樣板模式 Template Pattern)
 24. [拜訪者模式 Visitor Pattern](拜訪者模式 Visitor Pattern)
+
+---
 25. [MVC Pattern]()
 26. [Business Delegate Pattern]()
 27. [Composite Entity Pattern]()
