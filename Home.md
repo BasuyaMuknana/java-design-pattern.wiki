@@ -17,7 +17,7 @@
 13. [代理模式 Proxy Pattern](代理模式 Proxy Pattern)
 14. [責任鍊模式 Chain of Responsibility Pattern](責任鍊模式 Chain of Responsibility Pattern)
 15. [命令模式 Command Pattern](命令模式 Command Pattern)
-16. [轉譯器模式 Interpreter Pattern](轉譯器模式 Interpreter Pattern)
+16. [轉譯模式 Interpreter Pattern](轉譯模式 Interpreter Pattern)
 17. [迭代模式 Iterator Pattern](迭代模式 Iterator Pattern)
 18. [中介者模式 Mediator Pattern](中介者模式 Mediator Pattern)
 19. [備忘錄模式 Memento Pattern](備忘錄模式 Memento Pattern)
